@@ -2,3 +2,4 @@ Welcome to the GMU_GBA wiki!
 
 Here's a video showing how the user may interact with emulator: https://www.youtube.com/watch?v=C614mx1Gi9U&pp=ygUlcGxheWluZyB3aXRoIGdhbWVib3kgYWR2YW5jZSBlbXVsYXRvcg%3D%3D
 <img width="712" height="637" alt="image" src="https://github.com/user-attachments/assets/f194c336-b174-4aad-bf20-e39cd0301ee3" />
+![1000008095](https://github.com/user-attachments/assets/4fb23077-4184-4f67-990a-35476be330d2)
