@@ -8,6 +8,7 @@ Here's a video showing how the user may interact with emulator: https://www.yout
 
 # Revised Use Case Diagram Sprint 1 
 <img width="258" height="500" alt="image" src="https://github.com/user-attachments/assets/635ea52b-c44a-4c8d-a54c-6ac4277b0176" />
+<img width="722" height="499" alt="image" src="https://github.com/user-attachments/assets/850f5cf1-4c89-40ca-b803-a8243ed2425f" />
 
 ***Current feature: Controller input with User Interface***
 Full feature list:
