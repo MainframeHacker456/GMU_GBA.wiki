@@ -11,3 +11,6 @@ Full feature list:
 * pausing
 * fast forwarding
 * Color processing
+
+Challenges: We had a very rough time choosing a compatible GUI that works with SDL2, but we eventually narrowed down to the Win32 API, since it works directly with the actual window and SDL can pass events to it seamlessly.
+
