@@ -6,6 +6,9 @@ Here's a video showing how the user may interact with emulator: https://www.yout
 <img width="712" height="637" alt="image" src="https://github.com/user-attachments/assets/f194c336-b174-4aad-bf20-e39cd0301ee3" />
 <img width="1817" height="771" alt="Story Board" src="https://github.com/user-attachments/assets/ef269089-fdf6-4779-ba80-5ebabbfce424" />
 
+# Revised Use Case Diagram Sprint 1 
+<img width="258" height="500" alt="image" src="https://github.com/user-attachments/assets/635ea52b-c44a-4c8d-a54c-6ac4277b0176" />
+
 ***Current feature: Controller input with User Interface***
 Full feature list:
 * Controller input
