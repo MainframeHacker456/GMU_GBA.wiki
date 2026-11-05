@@ -1,6 +1,6 @@
 Welcome to the GMU_GBA wiki!
 
-Here's a video showing how the user may interact with emulator: https://www.youtube.com/watch?
+Here's a video showing how the user may interact with emulator: https://www.youtube.com/watchv=C614mx1Gi9U&pp=ygUlcGxheWluZyB3aXRoIGdhbWVib3kgYWR2YW5jZSBlbXVsYXRvcg%3D%3D
 
 # User Story Board Diagram
 <img width="712" height="637" alt="image" src="https://github.com/user-attachments/assets/f194c336-b174-4aad-bf20-e39cd0301ee3" />
