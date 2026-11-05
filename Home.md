@@ -9,6 +9,8 @@ Here's a video showing how the user may interact with emulator: https://www.yout
 # Revised Use Case Diagram Sprint 1 
 <img width="258" height="500" alt="image" src="https://github.com/user-attachments/assets/635ea52b-c44a-4c8d-a54c-6ac4277b0176" />
 <img width="722" height="499" alt="image" src="https://github.com/user-attachments/assets/850f5cf1-4c89-40ca-b803-a8243ed2425f" />
+<img width="1920" height="1080" alt="Untitled" src="https://github.com/user-attachments/assets/3f8ef3bc-ae98-4e0e-a82c-e2c132d7282d" />
+
 
 # Implementation Summary
 
