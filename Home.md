@@ -29,4 +29,13 @@ Challenges: We had a very rough time choosing a compatible GUI that works with S
 ## Change log
 
 ### Requirements:
-* Slight modifications to architecture as we have decided to also add keyboard remapping to our program.This occurred November 5th and we revise our oversight.
+* Slight modifications to architecture as we have decided to also add keyboard remapping to our program.This occurred November 5th when we realized how uncomfortable to current keyboard mappings were and we revised our oversight. Due to how tall the task was, we had to further allocate the work to group members.
+## Technologies Used
+1. Win32-Our GUI and front end
+2. SQLite-Database for our Keyboard mappings
+3. C-Main programming language for all software
+4. SDL2-Video front-end and event handler
+5. SDLController-Handles controller remapping,input, and connection
+
+
+
