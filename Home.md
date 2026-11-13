@@ -38,7 +38,7 @@ Challenges: We had a very rough time choosing a compatible GUI that works with S
 4. SDL2-Video front-end and event handler
 5. SDLController-Handles controller remapping,input, and connection
 
-##Contributions
+## Contributions
 * Keyboard remapping: 50% Temuulen 50% Donald
 * Controller Remapping: 50% Daryl 50% Ehsanul
 * Sarvar design decisions
