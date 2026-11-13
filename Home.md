@@ -42,7 +42,8 @@ Challenges: We had a very rough time choosing a compatible GUI that works with S
 * Controller Remapping: 50% Daryl 50% Ehsanul
 * Sarvar design decisions
 ## Software reuse:
-* We used parts from the original emulator template including, video.h, timer.h, io.h from the original author
-* * It helped us with speeding up our development process and allowed us to work on user features rather than working on something different.
-
+We used parts from the original emulator template including, video.h, timer.h, io.h from the original author: @gdkchan
+* It helped us with speeding up our development process and allowed us to work on user features rather than working on something different.
+We also used tutorials for the Win32 API: https://www.youtube.com/watch?v=8GCvZs55mEM
+* It healped us get started on working on our front end and how to actual take our backend and connect it to serve the user's UI needs.
 
