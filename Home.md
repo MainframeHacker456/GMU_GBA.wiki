@@ -39,6 +39,7 @@ Challenges: We had a very rough time choosing a compatible GUI that works with S
 5. SDLController-Handles controller remapping,input, and connection
 
 ## Contributions
+* We divided the work into two groups: team keyboard remapping and team controller remapping
 * Keyboard remapping: 50% Temuulen 50% Donald
 * Controller Remapping: 50% Daryl 50% Ehsanul
 * Sarvar design decisions
