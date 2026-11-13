@@ -40,8 +40,8 @@ Challenges: We had a very rough time choosing a compatible GUI that works with S
 
 ## Contributions
 * We divided the work into two groups: team keyboard remapping and team controller remapping
-* Keyboard remapping: 50% Temuulen 50% Donald
-* Controller Remapping: 50% Daryl 50% Ehsanul
+* Keyboard remapping: 50% Temuulen(on_key_remap()) 50% Donald (SQLite database and mappings storage)
+* Controller Remapping: 50% Daryl (configure_controller(), on_controller_remap()) 50% Ehsanul (Menu layout, and buttons logic)
 * Sarvar design decisions
 ## Software reuse:
 We used parts from the original emulator template including, video.h, timer.h, io.h from the original author: @gdkchan
