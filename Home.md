@@ -55,22 +55,22 @@ We also used tutorials for the Win32 API: https://www.youtube.com/watch?v=8GCvZs
 ##Change log:
 *The only change we had to our architecture is that we now allocate memory for in game save states. We realized that we needed to find a way for the user to continue their game even after they close it so we developed the model for our save files and we implemented it.
 
-##Technology used:
-*No changes from previous.
+## Technology used:
+* No changes from previous.
 
-##Contributions:
+## Contributions:
 
-*Ehsanul: Full screen options.
-*Daryl: Save states.
-*Temuulen: Fast forwarding.
-*Donald: Database.
-*Sarvar: Design decisions.
+* Ehsanul: Full screen options.
+* Daryl: Save states.
+* Temuulen: Fast forwarding.
+* Donald: Database.
+* Sarvar: Design decisions.
 
-##Software Reuse:
-*No changes from previous.
+## Software Reuse:
+* No changes from previous.
 
-##Agreement minutes with the GTA:
-*We agreed to work on save files/states with the guidance of the TA and to allow us to fully flesh out the feature, we deciding to work on that alone. We had to abandon the AI feature to meet the sprint deadline.
+## Agreement minutes with the GTA:
+* We agreed to work on save files/states with the guidance of the TA and to allow us to fully flesh out the feature, we deciding to work on that alone. We had to abandon the AI feature to meet the sprint deadline.
 
 
 <img width="1072" height="781" alt="image" src="https://github.com/user-attachments/assets/526fe309-fb17-4f0d-9463-b8d4a3269d1c" />
@@ -78,6 +78,6 @@ We also used tutorials for the Win32 API: https://www.youtube.com/watch?v=8GCvZs
 <img width="1076" height="783" alt="image" src="https://github.com/user-attachments/assets/e8048358-c474-4108-ac92-1fe6eef77474" />
 <img width="1078" height="776" alt="image" src="https://github.com/user-attachments/assets/ece5d779-1695-470a-bce0-11da0da19bb3" />
 
-##Takeaways from UX design, software design and implementation:
+## Takeaways from UX design, software design and implementation:
 As you can see in each of the three screenshots, the game supports optional fullscreen output, controller input along with customization options in our menu. It also supports save states.
 
