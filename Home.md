@@ -79,7 +79,7 @@ We also used tutorials for the Win32 API: https://www.youtube.com/watch?v=8GCvZs
 <img width="1078" height="776" alt="image" src="https://github.com/user-attachments/assets/ece5d779-1695-470a-bce0-11da0da19bb3" />
 
 ## Takeaways from UX design, software design and implementation:
-As you can see in each of the three screenshots, the game supports optional fullscreen output, controller input along with customization options in our menu. It also supports save states. It was actually during the design phase that we realized that we needed controller input and save states because we failed to to put those features that a user would expect in an emulator, so we made changes.
+As you can see in each of the three screenshots, the game supports optional fullscreen output, controller input along with customization options in our menu. It also supports save states.It was actually during the design phase that we realized that we needed controller input and save states because we failed to to put those features that a user would expect in an emulator, so we made changes. It was during the UX design phase where we refined our software. We added straight forward menus with feedback upon success thanks to those design principles.
 
 # What's Next?
 We want to continue to work on the emulator and add many more QOL features. 
