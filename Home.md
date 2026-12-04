@@ -47,5 +47,12 @@ Challenges: We had a very rough time choosing a compatible GUI that works with S
 We used parts from the original emulator template including, video.h, timer.h, io.h from the original author: @gdkchan
 * It helped us with speeding up our development process and allowed us to work on user features rather than working on something different.
 We also used tutorials for the Win32 API: https://www.youtube.com/watch?v=8GCvZs55mEM
-* It healped us get started on working on our front end and how to actual take our backend and connect it to serve the user's UI needs.
+* It helped us get started on working on our front end and how to actual take our backend and connect it to serve the user's UI needs.
+<img width="1072" height="781" alt="image" src="https://github.com/user-attachments/assets/526fe309-fb17-4f0d-9463-b8d4a3269d1c" />
+
+<img width="1076" height="783" alt="image" src="https://github.com/user-attachments/assets/e8048358-c474-4108-ac92-1fe6eef77474" />
+<img width="1078" height="776" alt="image" src="https://github.com/user-attachments/assets/ece5d779-1695-470a-bce0-11da0da19bb3" />
+
+##Takeaways from UX design, software design and implementation:
+As you can see in each of the three screenshots, the game supports optional fullscreen output, controller input along with customization options in our menu. It also supports save states.
 
